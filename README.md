@@ -111,7 +111,7 @@ Note: Each new scan overwrites the previous results file.
 ```bash
 EddyRecon/
 ├── Image/
-|      image.png
+|      └── image.png
 ├── eddyrecon.sh
 ├── README.md
 ├── LICENSE
