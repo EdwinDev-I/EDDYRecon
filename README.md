@@ -13,15 +13,17 @@ Built for Ethical Hackers and Network Security engineers to automate host or net
 * Port Range Scanning: Scan user-defined TCP port ranges.
 * Open Port Detection: Identify open ports on a target host.
 * Service Version Detection: Detect services and their reported versions using Nmap.
-* Scan Results Export: Automatically save scan output to scan_results.txt.
+* Scan Results Export: Automatically save scan output to `scan_results.txt`.
 * Target Input: Accept IP addresses and domain names.
 * Terminal Interface: Custom EddyRecon ASCII branding and colored terminal output.
+* Users, Shares and Password policies enumeration.
 * Input Validation: Validate user-entered port ranges.
 
 🛠️ Technologies Used
 
 * Bash Shell Scripting
 * Nmap
+* Enum4linux
 * Linux / Kali Linux
 
 📋 Requirements
