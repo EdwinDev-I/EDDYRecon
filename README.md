@@ -76,6 +76,7 @@ Enter your target IP address or domain name when prompted.
 Example:
 
 Enter target IP/domain: 192.168.1.10
+
 Enter port range (e.g. 1-1000): 1-1000
 
 EddyRecon will initiate the scan and identify open ports and their associated service versions.
@@ -83,10 +84,15 @@ EddyRecon will initiate the scan and identify open ports and their associated se
 📊 Example Scan Results
 
 PORT     STATE SERVICE VERSION
+
 22/tcp   open  ssh     OpenSSH
+
 80/tcp   open  http    Apache httpd
+
 443/tcp  open  https   Apache httpd
+
 3306/tcp open  mysql   MySQL
+
 
 Illustrative output only. Actual results depend on the target.
 
@@ -100,11 +106,13 @@ The file contains Nmap scan and Enum4liux information, including detected open p
 
 Note: Each new scan overwrites the previous results file.
 
+
 ### Developed By
 
 Ifeanyi Edwin Mgbolu
 
 Technology Builder & Researcher
+
 
 ### 📜 License
 EddyRecon is licensed under the:
@@ -119,6 +127,7 @@ Only scan systems and networks that you own or have explicit permission to test.
 The developer is not responsible for unauthorized or malicious use of this tool.
 
 ⸻
+
 
 ⭐ If you find EddyRecon useful, consider starring the repository and following the project for future updates.
 
