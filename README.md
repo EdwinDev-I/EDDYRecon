@@ -109,7 +109,7 @@ Note: Each new scan overwrites the previous results file.
 
 ### Developed By
 
-Ifeanyi Edwin Mgbolu
+[Ifeanyi Edwin Mgbolu](https://github.com/EdwinDev-I)
 
 Technology Builder & Researcher
 
