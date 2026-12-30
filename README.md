@@ -100,6 +100,17 @@ The file contains Nmap scan and Enum4liux information, including detected open p
 
 Note: Each new scan overwrites the previous results file.
 
+### Developed By
+
+Ifeanyi Edwin Mgbolu
+
+Technology Builder & Researcher
+
+### License
+EddyRecon is licensed under the:
+
+MIT License.
+
 ## ⚠️ Disclaimer
 >🔐 Responsible Usage
 EddyRecon is intended for educational purposes, network troubleshooting, and authorized security assessments.
