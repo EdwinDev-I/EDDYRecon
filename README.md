@@ -106,10 +106,11 @@ Ifeanyi Edwin Mgbolu
 
 Technology Builder & Researcher
 
-### License
+### 📜 License
 EddyRecon is licensed under the:
 
-MIT License.
+[MIT License.](LICENSE)
+
 
 ## ⚠️ Disclaimer
 >🔐 Responsible Usage
