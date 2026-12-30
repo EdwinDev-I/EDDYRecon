@@ -1,6 +1,6 @@
-EddyRecon 🔍
+## EddyRecon 🔍
 
-Network Reconnaissance & Port Scanning Tool
+### Network Reconnaissance & Port Scanning Tool
 
 EddyRecon is a Bash-based network reconnaissance tool powered by Nmap and Enum4Linux. It automates TCP port scanning, identifies open ports, detects running services and their versions, enumerate users, shares, password policy and saves scan results to a text file for further analysis.
 
