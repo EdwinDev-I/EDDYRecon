@@ -106,6 +106,8 @@ The file contains Nmap scan and Enum4liux information, including detected open p
 
 Note: Each new scan overwrites the previous results file.
 
+---
+
 ### Project Structure 
 
 ```bash
@@ -118,18 +120,23 @@ EddyRecon/
 └── scan_results.txt
 ```
 
+---
+
 ### Developed By
 
 [Ifeanyi Edwin Mgbolu](https://github.com/EdwinDev-I)
 
 Technology Builder & Researcher
 
+---
 
 ### 📜 License
 EddyRecon is licensed under the:
 
 [MIT License.](LICENSE)
 
+
+---
 
 ## ⚠️ Disclaimer
 >🔐 Responsible Usage
