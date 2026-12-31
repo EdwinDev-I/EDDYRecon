@@ -1,5 +1,5 @@
 #!/bin/bash
-#Check if IP of target is entered
+
 # ==========================================
 #             EDDYRECON SCANNER
 #          Network & Host Reconnaissance Tool
